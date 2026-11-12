@@ -8,14 +8,6 @@ import { cn } from "@/lib/utils";
 import { Logo } from "@/components/ui/Logo";
 import { logoFor } from "@/content/logos";
 
-const KIND_LABEL: Record<ExperienceEntry["kind"], string> = {
-  engineering: "Engineering",
-  leadership: "Leadership",
-  research: "Research",
-  trade: "Trade",
-  volunteer: "Volunteer",
-};
-
 /**
  * Expandable timeline. Every entry's summary is visible without interaction;
  * expanding reveals the detail. The first entry with detail opens by default so the page
@@ -111,10 +103,9 @@ export function Timeline({ entries }: { entries: ExperienceEntry[] }) {
                 >
                   {entry.timeline}
                 </MetaLabel>
-                <MetaLabel className="text-fg-4">
-                  {KIND_LABEL[entry.kind]}
-                  {entry.location && ` · ${entry.location}`}
-                </MetaLabel>
+                {entry.location && (
+                  <MetaLabel className="text-fg-4">{entry.location}</MetaLabel>
+                )}
               </div>
 
               <div className="mt-4 lg:mt-0">
@@ -192,11 +183,3 @@ export function Timeline({ entries }: { entries: ExperienceEntry[] }) {
   );
 }
 
-/** Small key explaining the timeline's registers. Static, no interaction. */
-export function TimelineLegend() {
-  return (
-    <p className="u-meta text-fg-4">
-      {Object.values(KIND_LABEL).join("  ·  ")}
-    </p>
-  );
-}

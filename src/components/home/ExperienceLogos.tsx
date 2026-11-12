@@ -16,7 +16,7 @@ export function ExperienceLogos({ className }: { className?: string }) {
     >
       {orgLogos.map((logo) => {
         const entry = experience.find((e) => logoFor(e.organization)?.id === logo.id);
-        const mark = <Logo logo={logo} size={logo.width / logo.height > 2 ? 26 : 40} />;
+        const mark = <Logo logo={logo} size={logo.homeSize ?? (logo.width / logo.height > 2 ? 26 : 40)} />;
         return (
           <li key={logo.id}>
             {entry ? (

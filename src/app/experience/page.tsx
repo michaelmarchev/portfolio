@@ -1,4 +1,4 @@
-import { Timeline, TimelineLegend } from "@/components/experience/Timeline";
+import { Timeline } from "@/components/experience/Timeline";
 import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
 import { ContactCta } from "@/components/sections/ContactCta";
@@ -45,7 +45,6 @@ export default function ExperiencePage() {
               <MetaLabel as="h2" tone="strong">
                 Roles
               </MetaLabel>
-              <TimelineLegend />
             </div>
             <Timeline entries={experience} />
           </Reveal>

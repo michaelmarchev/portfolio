@@ -22,12 +22,15 @@ export interface OrgLogo {
   match: string[];
   /** Black-on-transparent marks that need lightness inverted on dark. */
   invertOnDark?: boolean;
+  /** Height on the homepage logo row, where the default reads too small. */
+  homeSize?: number;
 }
 
 export const orgLogos: OrgLogo[] = [
   {
     id: "amazon-robotics",
     invertOnDark: true,
+    homeSize: 44,
     src: "/images/logo-amazon-robotics.png",
     alt: "Amazon Robotics logo",
     width: 440,
