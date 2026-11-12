@@ -3,6 +3,17 @@ import type { ExperienceEntry } from "@/lib/types";
 /** Newest first. `start` is the sort key; `timeline` is what renders. */
 export const experience: ExperienceEntry[] = [
   {
+    id: "amazon-robotics",
+    organization: "Amazon Robotics",
+    role: "Hardware Development Engineer Intern",
+    location: "",
+    timeline: "Spring 2027 (Incoming)",
+    start: "2027-01",
+    kind: "engineering",
+    summary: "Incoming Hardware Development Engineer Intern for my Spring 2027 co-op.",
+    detail: [],
+  },
+  {
     id: "generate-lumafield",
     organization: "Generate Product Development Studio / Lumafield Project",
     role: "Mechanical Technical Lead",

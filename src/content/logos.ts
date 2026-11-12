@@ -26,6 +26,15 @@ export interface OrgLogo {
 
 export const orgLogos: OrgLogo[] = [
   {
+    id: "amazon-robotics",
+    invertOnDark: true,
+    src: "/images/logo-amazon-robotics.png",
+    alt: "Amazon Robotics logo",
+    width: 440,
+    height: 137,
+    match: ["amazon robotics"],
+  },
+  {
     id: "generate",
     invertOnDark: true,
     src: "/images/logo-generate.png",
