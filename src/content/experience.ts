@@ -5,12 +5,12 @@ export const experience: ExperienceEntry[] = [
   {
     id: "amazon-robotics",
     organization: "Amazon Robotics",
-    role: "Hardware Development Engineer Intern",
+    role: "Incoming Hardware Development Engineer Intern",
     location: "North Reading, MA",
     timeline: "Spring 2027 (Incoming)",
     start: "2027-01",
     kind: "engineering",
-    summary: "Incoming Hardware Development Engineer Intern for Spring 2027 Co-op at BOS12 location.",
+    summary: "Spring 2027 Co-op at BOS12 location",
     detail: [],
   },
   {
